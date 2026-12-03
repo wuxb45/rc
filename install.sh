@@ -111,9 +111,9 @@ git -C ${DEST}/.vim/pack/p/start/nerdtree pull
 [[ -d ${DEST}/.vim/pack/p/start/supertab ]] || git clone https://github.com/ervandew/supertab.git ${DEST}/.vim/pack/p/start/supertab
 git -C ${DEST}/.vim/pack/p/start/supertab pull
 
-# Copilot
-[[ -d ${DEST}/.vim/pack/p/start/copilot ]] || git clone https://github.com/github/copilot.vim.git ${DEST}/.vim/pack/p/start/copilot
-git -C ${DEST}/.vim/pack/p/start/copilot pull
+# Copilot (deprecated)
+#[[ -d ${DEST}/.vim/pack/p/start/copilot ]] || git clone https://github.com/github/copilot.vim.git ${DEST}/.vim/pack/p/start/copilot
+#git -C ${DEST}/.vim/pack/p/start/copilot pull
 
 # rainbow csv
 [[ -d ${DEST}/.vim/pack/p/start/rainbow_csv ]] || git clone https://github.com/mechatroner/rainbow_csv.git ${DEST}/.vim/pack/p/start/rainbow_csv
