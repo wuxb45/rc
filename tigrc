@@ -4,3 +4,6 @@ set commit-order = default
 set show-untracked = no
 set main-view-id-display = yes
 set main-view-author-display = abbreviated
+set mouse = true
+set mouse-scroll = 3
+set mouse-wheel-cursor = true
